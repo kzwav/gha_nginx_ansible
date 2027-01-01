@@ -1,6 +1,6 @@
 ---
 - name: Instalacja Docker, i strony na Nginx
-  hosts: docker.adminakademia.lan
+  hosts: docker.konrad.lan
   become: true
 
   vars:
