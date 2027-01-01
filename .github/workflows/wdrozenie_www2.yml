@@ -140,7 +140,7 @@ jobs:
                 children:
                   serweryweb:
                     hosts:
-                      docker.adminakademia.lan:
+                      docker.konrad.lan:
                         ansible_host: ${IP_HOSTA}
                         ansible_connection: ssh
                         ansible_ssh_user: ${SSH_USER}
