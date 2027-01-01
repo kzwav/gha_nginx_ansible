@@ -39,7 +39,7 @@ jobs:
                       docker.konrad.lan:
                         ansible_host: ${IP_HOSTA}
                         ansible_connection: ssh
-                        ansible_ssh_user: kursnat
+                        ansible_ssh_user: kz
           EOF
           echo ""
           echo "Uruchamianie wdrożenia strony www"
